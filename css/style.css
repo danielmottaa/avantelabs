@@ -720,6 +720,10 @@ li {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .system-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
   .footer-grid {
     grid-template-columns: 1.5fr 1fr 1fr;
   }
@@ -774,8 +778,12 @@ li {
   }
 
   .systems-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     align-items: start;
+  }
+
+  .system-card:last-child:nth-child(odd) {
+    grid-column: auto;
   }
 
   .contact-panel {
